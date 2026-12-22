@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: secure_crm_lab
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: ${LAB_PG_PASSWORD:?Set LAB_PG_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U lab -d secure_crm_lab"]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+    volumes:
+      - labdb:/var/lib/postgresql/data
+    networks: [labnet]
+  api:
+    build: .
+    environment:
+      LAB_DEMO_PASSWORD: ${LAB_DEMO_PASSWORD:?Set LAB_DEMO_PASSWORD}
+      LAB_PG_PASSWORD: ${LAB_PG_PASSWORD:?Set LAB_PG_PASSWORD}
+      LAB_PG_HOST: db
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+    networks: [labnet]
+networks:
+  labnet:
+    internal: true
+volumes:
+  labdb: {}
