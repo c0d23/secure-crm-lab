@@ -1,0 +1,25 @@
+test_audit_scoped_and_redacted (test_lab.LabTests.test_audit_scoped_and_redacted) ... ok
+test_credentials_never_stored_as_plaintext (test_lab.LabTests.test_credentials_never_stored_as_plaintext) ... ok
+test_cross_org_denied_even_admin (test_lab.LabTests.test_cross_org_denied_even_admin) ... ok
+test_expired_session_denied (test_lab.LabTests.test_expired_session_denied) ... ok
+test_invalid_stage_rejected (test_lab.LabTests.test_invalid_stage_rejected) ... ok
+test_invalid_token_denied (test_lab.LabTests.test_invalid_token_denied) ... ok
+test_invalid_transition_rejected (test_lab.LabTests.test_invalid_transition_rejected) ... ok
+test_local_dashboard_is_self_contained (test_lab.LabTests.test_local_dashboard_is_self_contained) ... ok
+test_logout_revokes_session (test_lab.LabTests.test_logout_revokes_session) ... ok
+test_manager_cross_org_write_denied (test_lab.LabTests.test_manager_cross_org_write_denied) ... ok
+test_manager_reads_own_org (test_lab.LabTests.test_manager_reads_own_org) ... ok
+test_out_of_range_id_rejected (test_lab.LabTests.test_out_of_range_id_rejected) ... ok
+test_owner_can_update_stage (test_lab.LabTests.test_owner_can_update_stage) ... ok
+test_peer_write_denied_and_unchanged (test_lab.LabTests.test_peer_write_denied_and_unchanged) ... ok
+test_role_spoof_rejected (test_lab.LabTests.test_role_spoof_rejected) ... ok
+test_seller_audit_forbidden (test_lab.LabTests.test_seller_audit_forbidden) ... ok
+test_seller_peer_denied (test_lab.LabTests.test_seller_peer_denied) ... ok
+test_seller_reads_only_owned (test_lab.LabTests.test_seller_reads_only_owned) ... ok
+test_unauthenticated_denied (test_lab.LabTests.test_unauthenticated_denied) ... ok
+test_wrong_password_denied (test_lab.LabTests.test_wrong_password_denied) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 17.589s
+
+OK
